@@ -86,24 +86,29 @@
 <img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/h_projects.svg" width="100%" alt="Projects"/>
 
 <table>
-<tr><td width="50%"><a href="https://github.com/Atharva0177?tab=repositories&q=platetrack"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card1.svg" width="100%" alt="platetrack"/></a></td><td width="50%"><a href="https://github.com/Atharva0177?tab=repositories&q=roadwatch"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card2.svg" width="100%" alt="roadwatch"/></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/Atharva0177?tab=repositories&q=framequery"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card3.svg" width="100%" alt="framequery"/></a></td><td width="50%"><a href="https://github.com/Atharva0177?tab=repositories&q=retinascreen"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card4.svg" width="100%" alt="retinascreen"/></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/Atharva0177?tab=repositories&q=posetrack3d"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card5.svg" width="100%" alt="posetrack3d"/></a></td><td width="50%"><a href="https://github.com/Atharva0177?tab=repositories&q=pestdetect"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card6.svg" width="100%" alt="pestdetect"/></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Atharva0177/Retina-Screen"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card1.svg" width="100%" alt="Retina-Screen"/></a></td><td width="50%"><a href="https://github.com/Atharva0177/Brain-Seg"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card2.svg" width="100%" alt="Brain-Seg"/></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Atharva0177/Brain-Tumor-Classification"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card3.svg" width="100%" alt="Brain-Tumor-Classification"/></a></td><td width="50%"><a href="https://github.com/Atharva0177/CiteRAG"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card4.svg" width="100%" alt="CiteRAG"/></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Atharva0177/Solar-Energy-Prediction"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card5.svg" width="100%" alt="Solar-Energy-Prediction"/></a></td><td width="50%"><a href="https://github.com/Atharva0177/Stock-Price-Prediction"><img src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/main/assets/card6.svg" width="100%" alt="Stock-Price-Prediction"/></a></td></tr>
 </table>
 
 <details>
-<summary><b>More work</b></summary>
+<summary><b>More repositories</b></summary>
 <br/>
 
-- **MultiTrack**: multi object tracking on MOT17 and MOT20
-- **FlowEst**: optical flow on MPI Sintel and KITTI with a cross domain study
-- **Human Motion Intelligence**: action recognition and fall detection from pose
-- **BraTS segmentation** and **Brain Tumor MRI classification**
-- **MURA** X-ray abnormality classification and a **Chest X-ray** screening classifier
-- **RAG system** for document question answering with source references
-- **Patient Management System** for hospitals
-- **Stock prediction platform** for Indian markets
-- **Real estate platform** and **RestaurantOS** POS concept
+- [**AutoML**](https://github.com/Atharva0177/AutoML): AutoML
+- [**Sign-to-Text-Language**](https://github.com/Atharva0177/Sign-to-Text-Language): Sign to text recognition
+- [**Face_Recognition**](https://github.com/Atharva0177/Face_Recognition): Face detection and recognition GUI with OpenCV
+- [**Attendace_management_system**](https://github.com/Atharva0177/Attendace_management_system): Attendance by face recognition
+- [**Secure-Vault-Pro**](https://github.com/Atharva0177/Secure-Vault-Pro): Secure vault app
+- [**Expense-Planner**](https://github.com/Atharva0177/Expense-Planner): Expense planner
+- [**Focusly-Productivity-Tracker**](https://github.com/Atharva0177/Focusly-Productivity-Tracker): Productivity tracker
+- [**F1-IntelligenceHub**](https://github.com/Atharva0177/F1-IntelligenceHub): F1 data hub
+- [**Chess-Engine**](https://github.com/Atharva0177/Chess-Engine): Chess engine
+- [**NAS-Network-Attached-Storage**](https://github.com/Atharva0177/NAS-Network-Attached-Storage): Network attached storage
+- [**code-explainer**](https://github.com/Atharva0177/code-explainer): Code explainer
+- [**world-quant**](https://github.com/Atharva0177/world-quant): WorldQuant research notebooks
+
+[All repositories](https://github.com/Atharva0177?tab=repositories)
 
 </details>
 
@@ -113,8 +118,6 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Atharva0177&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&rank_icon=github" alt="Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva0177&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Languages"/>
 
 <img src="https://streak-stats.demolab.com?user=Atharva0177&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak"/>
 
@@ -125,15 +128,20 @@
 <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Atharva0177&theme=tokyonight" alt="Repos per language"/></td>
 <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Atharva0177&theme=tokyonight" alt="Commits per language"/></td>
 </tr>
+<tr>
+<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Atharva0177&theme=tokyonight" alt="Stats"/></td>
+<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Atharva0177&theme=tokyonight&utcOffset=5.5" alt="Productive time"/></td>
+</tr>
 </table>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Atharva0177&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&area_color=1f6feb" width="100%" alt="Activity graph"/>
+<img src="https://ghchart.rshah.org/58a6ff/Atharva0177" width="100%" alt="Contributions"/>
 
+<!-- Snake: after running the Generate Snake workflow once, uncomment this block
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharva0177/Atharva0177/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Atharva0177/Atharva0177/output/github-contribution-grid-snake.svg"/>
   <img alt="Snake" src="https://raw.githubusercontent.com/Atharva0177/Atharva0177/output/github-contribution-grid-snake-dark.svg"/>
 </picture>
+-->
 
 </div>
 
